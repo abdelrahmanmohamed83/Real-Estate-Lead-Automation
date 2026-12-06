@@ -1,12 +1,12 @@
-# AI-Powered Real Estate Lead Automation (Havenly)
+# AI-Powered Real Estate Lead Automation 
 
-An AI-powered real estate lead qualification, CRM synchronization, notification, and follow-up automation service built with **FastAPI**, **LangGraph**, **Google Gemini**, **HubSpot CRM**, **APScheduler**, and **Telegram**, paired with a web enquiry UI (**Havenly**).
+An AI-powered real estate lead qualification, CRM synchronization, notification, and follow-up automation service built with **FastAPI**, **LangGraph**, **Google Gemini**, **HubSpot CRM**, **APScheduler**, and **Telegram**, paired with a web enquiry UI.
 
 ---
 
 ## Features
 
-- **Web Enquiry Frontend (`Havenly`)**: Clean, responsive landing page and lead capture form served directly by FastAPI at `/`.
+- **Web Enquiry Frontend : Clean, responsive landing page and lead capture form served directly by FastAPI at `/`.
 - **LangGraph Lead Processing Pipeline**:
   1. **Validation**: Ensures non-empty name and message, and validates phone numbers (`10–15` digits, optional leading `+`).
   2. **AI Requirement Extraction**: Uses Google Gemini (`gemini-3.5-flash` via `langchain-google-genai`) with structured output (`ExtractedLead`) to extract `intent`, `property_type`, `location`, `bedrooms`, `budget`, `currency`, and `move_in_time`.
