@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Find your next home with a real estate team that responds in minutes."
+    />
+    <title>Havenly — Find a home that feels right</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main>
+      <section class="hero" id="top">
+        <nav class="nav container" aria-label="Main navigation">
+          <a class="brand" href="#top" aria-label="Havenly home">
+            <span class="brand-mark">H</span><span>havenly</span>
+          </a>
+          <a class="nav-link" href="#enquire">Talk to an advisor <span>→</span></a>
+        </nav>
+
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow"><span></span> Real estate, made personal</p>
+            <h1>Find a home<br />that feels <em>right.</em></h1>
+            <p class="intro">
+              Tell us what you are looking for. Our property specialists will
+              match you with homes worth seeing—without the endless searching.
+            </p>
+            <div class="proof">
+              <div class="avatars" aria-hidden="true"><i></i><i></i><i></i></div>
+              <p><strong>1,200+</strong> buyers and renters matched this year</p>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-hidden="true">
+            <div class="sun"></div>
+            <div class="home home-back"></div>
+            <div class="home home-front">
+              <div class="window window-one"></div>
+              <div class="window window-two"></div>
+              <div class="door"></div>
+            </div>
+            <div class="plant plant-left"></div>
+            <div class="plant plant-right"></div>
+            <div class="location-card"><span>⌖</span><div><b>Alexandria</b><small>Homes tailored to you</small></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="enquiry-section" id="enquire">
+        <div class="container enquiry-layout">
+          <div class="section-copy">
+            <p class="eyebrow"><span></span> Start your search</p>
+            <h2>Your next move starts with a conversation.</h2>
+            <p>Share a few details and a local advisor will get back to you with relevant options.</p>
+            <div class="feature-list">
+              <div><b>01</b><span>Tell us what matters most</span></div>
+              <div><b>02</b><span>We find your best matches</span></div>
+              <div><b>03</b><span>Tour homes on your schedule</span></div>
+            </div>
+          </div>
+
+          <form id="lead-form" class="lead-form" novalidate>
+            <div class="form-heading"><h3>Tell us about your move</h3><p>We usually reply within minutes.</p></div>
+            <div class="field-row">
+              <label>Full name<input name="name" type="text" placeholder="Your name" autocomplete="name" required /></label>
+              <label>Phone number<input name="phone" type="tel" placeholder="01XXXXXXXXX" autocomplete="tel" pattern="\+?[0-9]{10,15}" required /></label>
+            </div>
+            <label>Email address <span class="optional">optional</span><input name="email" type="email" placeholder="you@example.com" autocomplete="email" /></label>
+            <label>What are you looking for?<textarea name="message" rows="5" placeholder="For example: I am looking to buy a 3-bedroom apartment in Alexandria, with a budget of 5M EGP." required></textarea></label>
+            <p class="form-error" id="form-error" role="alert"></p>
+            <button class="submit-button" type="submit"><span>Find my perfect home</span><b>→</b></button>
+            <p class="privacy">By submitting, you agree to be contacted about suitable properties.</p>
+          </form>
+
+          <div class="success-card" id="success-card" hidden aria-live="polite">
+            <div class="check">✓</div>
+            <p class="eyebrow"><span></span> Request received</p>
+            <h3>We’re on it.</h3>
+            <p>Your preferences have been shared with our property team.</p>
+            <button class="text-button" id="send-another" type="button">Send another enquiry →</button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer><div class="container"><span>© 2026 Havenly</span><span>Thoughtful real estate guidance.</span></div></footer>
+    <script src="/static/app.js"></script>
+  </body>
+</html>
